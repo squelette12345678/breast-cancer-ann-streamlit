@@ -186,7 +186,7 @@ features = features_mean + features_se + features_worst
 def charger_modele():
 
     modele = tf.keras.models.load_model(
-        "models/ann2_cancer.keras"
+        "models/ann2_cancer.h5"
     )
 
     scaler = joblib.load(
